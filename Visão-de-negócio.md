@@ -1,4 +1,4 @@
-**Nome da Empresa:** Crédito Varejo Fácil
+**Nome da Empresa:** Sistema de crédito registrado
 
 **Visão de Negócio:**
 Ser a principal parceira das pequenas e médias empresas no setor varejista, proporcionando soluções inovadoras e acessíveis para aprimorar o gerenciamento de crédito de compras. Nosso objetivo é impulsionar a eficiência operacional, aumentar a satisfação do cliente e capacitar as empresas com tecnologia acessível para uma tomada de decisão informada.
