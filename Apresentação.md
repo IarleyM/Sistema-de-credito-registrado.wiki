@@ -6,6 +6,7 @@
 
 ## Mikael Mota Feitosa Sales
  - Backend
+ - Análise de Teste
 
 ## Andressa Carvalho de Medeiros
  - Frontend
