@@ -14,9 +14,9 @@
 5. O ator recebe uma confirmação da compra registrada.
 
 **Fluxo Alternativo:**
-1.Usuário não possui credito disponível.
+1. Usuário não possui credito disponível.
   - compra não realizada.
-2.Produto indisponível.
+2. Produto indisponível.
   - compra não completa.
 
 **2. Caso de Uso: Consultar Histórico de Compras**
