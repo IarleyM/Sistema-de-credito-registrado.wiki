@@ -6,10 +6,10 @@
 ## Mikael Mota Feitosa Sales
  - backend
 
-##Andressa Carvalho de Medeiros
+## Andressa Carvalho de Medeiros
  - backend
 
-##Rodrigo Bezerra Mourão
+## Rodrigo Bezerra Mourão
  - frontend
 
 
