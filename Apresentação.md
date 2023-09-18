@@ -1,15 +1,18 @@
 # Equipe
 
 ## José Iarley L Costa Melo
- - backend
+ - Backend.
+ - Devops.
 
 ## Mikael Mota Feitosa Sales
- - backend
+ - Backend
 
 ## Andressa Carvalho de Medeiros
- - backend
+ - Frontend
+ - Grafic design
 
 ## Rodrigo Bezerra Mourão
- - frontend
+ - Backend
+ - Marketing
 
 
