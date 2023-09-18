@@ -4,5 +4,5 @@ Auxiliará pequenas e médias empresas cujo atendimento se caracteriza no campo 
 Equipe:
 * José Iarley Lima Costa- 509439
 * Mikael Mota Feitosa Sales - 508700
-* Andressa Carvalho Medeiros - 475941
+* Andressa Carvalho de Medeiro - 475941
 * Rodrigo Bezerra Mourão- 508753
