@@ -17,3 +17,9 @@
  - Marketing
 
 
+# Cliente 
+## usuario
+ - Pessoas fisicas 
+ - Pessoas juridicas
+
+
