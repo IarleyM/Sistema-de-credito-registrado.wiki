@@ -1,6 +1,6 @@
 **1. Caso de Uso: Registrar Compras a Prazo**
 
-**Pré-requisito: Estar resgistrado no sistema
+** Pré-requisito: Estar registrado no sistema
 
 **Ator Principal:** Vendedor ou Funcionário da Empresa Varejista
 
