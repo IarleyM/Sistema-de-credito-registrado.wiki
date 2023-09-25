@@ -80,7 +80,7 @@
 1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
 
-##5. Configuração de Notificações
+## 5. Configuração de Notificações
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
