@@ -1,6 +1,6 @@
-## 1. Caso de Uso: Registrar Compras a Prazo**
+## 1. Caso de Uso: Registrar Compras a Prazo
 
-** Pré-requisito: Estar registrado no sistema
+**Pré-requisito: Estar registrado no sistema
 
 **Ator Principal:** Vendedor ou Funcionário da Empresa Varejista
 
@@ -14,13 +14,11 @@
 5. O ator recebe uma confirmação da compra registrada.
 
 **Fluxo Alternativo:**
-1. O ator não possui registro.
-   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
-2. Senha ou login informado incorreto.
+1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
-3. Usuário não possui credito disponível.
+2. Usuário não possui credito disponível.
    - compra não realizada, pop-up com mensagem de creditos insuficientes.
-4. Produto indisponível.
+3. Produto indisponível.
    - compra não completa, pop-up com mensagem de falta de produto.
 
 ## 2. Caso de Uso: Consultar Histórico de Compras**
@@ -37,11 +35,9 @@
 5. O ator pode visualizar detalhes de cada compra.
 
 **Fluxo Alternativo:**
-1. O ator não possui registro.
-   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
-2. Senha ou login informado incorreto.
+1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
-3. O ator não possui autorização para visualizar os dados requeridos.
+2. O ator não possui autorização para visualizar os dados requeridos.
    - mensagem exibindo o acesso indisponivel para aquele usuario.
 
 ## 3. Caso de Uso: Análise de Crédito do Cliente**
@@ -58,13 +54,11 @@
 5. A plataforma fornece uma recomendação sobre a aprovação ou rejeição da compra.
 
 **Fluxo Alternativo:**
-1. O ator não possui registro.
-   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
-2. Senha ou login informado incorreto.
+1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
-3. Cliente informado inesistente
+2. Cliente informado inesistente
    - Destaque nos campos de preenchimento e mensagem informando que o cliente não foi encontrado.
-4. Criterios não selecionados
+3. Criterios não selecionados
    - Mensagem notificando os campos que faltam ser preenchidos. 
 
 ## 4. Caso de Uso: Relatórios de Desempenho**
@@ -81,9 +75,7 @@
 5. O ator pode baixar ou visualizar o relatório.
 
 **Fluxo Alternativo:**
-1. O ator não possui registro.
-   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
-2. Senha ou login informado incorreto.
+1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
 
 ##5. Caso de Uso: Configuração de Notificações**
