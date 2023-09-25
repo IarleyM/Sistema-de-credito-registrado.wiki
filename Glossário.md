@@ -20,5 +20,3 @@
 | Custo-benefício                 | A relação entre o custo de nossa solução e os benefícios percebidos pelos clientes. |
 | Gargalos de Processo             | Pontos de estrangulamento ou atrasos nos processos operacionais que podem prejudicar a eficiência. |
 | Compliance Financeiro           | O cumprimento das normas e regulamentações financeiras e contábeis aplicáveis às transações de compras a prazo. |
-
-Esta tabela fornece uma visão clara dos termos essenciais relacionados ao problema e à solução da empresa, facilitando a compreensão e comunicação eficaz dentro da organização e com os clientes.
