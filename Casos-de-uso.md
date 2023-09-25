@@ -21,7 +21,7 @@
 3. Produto indisponível.
    - compra não completa, pop-up com mensagem de falta de produto.
 
-## 2. Caso de Uso: Consultar Histórico de Compras**
+## 2. Caso de Uso: Consultar Histórico de Compras
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -40,7 +40,7 @@
 2. O ator não possui autorização para visualizar os dados requeridos.
    - mensagem exibindo o acesso indisponivel para aquele usuario.
 
-## 3. Caso de Uso: Análise de Crédito do Cliente**
+## 3. Caso de Uso: Análise de Crédito do Cliente
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -61,7 +61,7 @@
 3. Criterios não selecionados
    - Mensagem notificando os campos que faltam ser preenchidos. 
 
-## 4. Caso de Uso: Relatórios de Desempenho**
+## 4. Caso de Uso: Relatórios de Desempenho
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -78,7 +78,7 @@
 1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
 
-##5. Caso de Uso: Configuração de Notificações**
+##5. Caso de Uso: Configuração de Notificações
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
