@@ -112,5 +112,15 @@
  - O produto é adicinado a base de dados.
 
 # Casos de uso informais
+### 1.Cancelar pedido
+- Começa quando o usuario faz login no sistema, o usuario vai na aba de "meus pedidos" visualiza os pedidos realizados, ao visualizar a lista de pedidos, ele vai a barra de buscas e insere o nome ou numero(id) do pedido especifico que deseja visualizar, ao visualizar o pedido, o usuario o seleciona abrindo a janela que exibe as informações detalhadas do pedido, vai no canto superior direito e clica em "cancelar pedido", o programa pede sua senha antes de confirmar o concelamento e depois que o cliente informa e clica em "confirmar", o pedido é cancelado.
 
-### 1.
+### 2.Requisitar balanço patrimonial
+ - Algumas vezes, o usuario que quer receber informações de saida de um produto especifico, mesmo não tendo sido ele (usuario) a cadastrar o produto, então ele vai na aba de pesquisa, busca o produto, seleciona-o e clica em visualizar produto, no canto superior esquerdo ele seleciona a caixa "acompanhar vendas", agora todos os registro de saida do produto serão notificados via relatorios periodicos.
+
+### 3.  
+
+
+
+
+
