@@ -1,4 +1,4 @@
-**1. Caso de Uso: Registrar Compras a Prazo**
+## 1. Caso de Uso: Registrar Compras a Prazo**
 
 ** Pré-requisito: Estar registrado no sistema
 
@@ -23,7 +23,7 @@
 4. Produto indisponível.
    - compra não completa, pop-up com mensagem de falta de produto.
 
-**2. Caso de Uso: Consultar Histórico de Compras**
+## 2. Caso de Uso: Consultar Histórico de Compras**
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -44,7 +44,7 @@
 3. O ator não possui autorização para visualizar os dados requeridos.
    - mensagem exibindo o acesso indisponivel para aquele usuario.
 
-**3. Caso de Uso: Análise de Crédito do Cliente**
+## 3. Caso de Uso: Análise de Crédito do Cliente**
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -57,7 +57,17 @@
 4. A plataforma analisa a capacidade de crédito do cliente com base em critérios pré-definidos.
 5. A plataforma fornece uma recomendação sobre a aprovação ou rejeição da compra.
 
-**4. Caso de Uso: Relatórios de Desempenho**
+**Fluxo Alternativo:**
+1. O ator não possui registro.
+   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
+2. Senha ou login informado incorreto.
+   - Destaque nos campus de senha e login e mensagem de erro.
+3. Cliente informado inesistente
+   - Destaque nos campos de preenchimento e mensagem informando que o cliente não foi encontrado.
+4. Criterios não selecionados
+   - Mensagem notificando os campos que faltam ser preenchidos. 
+
+## 4. Caso de Uso: Relatórios de Desempenho**
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
@@ -70,7 +80,13 @@
 4. A plataforma gera o relatório com informações sobre o desempenho das vendas a prazo, inadimplências, etc.
 5. O ator pode baixar ou visualizar o relatório.
 
-**5. Caso de Uso: Configuração de Notificações**
+**Fluxo Alternativo:**
+1. O ator não possui registro.
+   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
+2. Senha ou login informado incorreto.
+   - Destaque nos campus de senha e login e mensagem de erro.
+
+##5. Caso de Uso: Configuração de Notificações**
 
 **Ator Principal:** Gerente ou Funcionário da Empresa Varejista
 
