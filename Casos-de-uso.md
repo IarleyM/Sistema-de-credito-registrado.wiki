@@ -86,15 +86,7 @@
 
 # Casos de uso resumidos
 
-### 5. Configuração de Notificações
-
-**Ator Principal:** Gerente ou Funcionário da Empresa Varejista
-
-**Descrição:** O ator configura notificações para receber alertas sobre compras a prazo vencidas ou inadimplentes.
-
-**Fluxo Principal:**
-1. O ator acessa a plataforma.
-2. Seleciona a opção para configurar notificações.
-3. Define as preferências de notificação, como frequência e tipos de alerta desejados.
-4. A plataforma configura as notificações de acordo com as preferências do ator.
-5. O ator recebe alertas conforme configurado.
+### 1. Relatório de desempenho de vendas
+ - Seleciona o funcionario ou filial que desejar.
+ - Seleciona o periodo que deseja verificar os registros.
+ - O relatório é exibido na tela e tambem pode ser baixado. 
