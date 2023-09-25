@@ -18,7 +18,7 @@
 
 
 # Cliente 
-A demanda do cliente para a empresa é melhorar o desempenho de pequenas e médias empresas no varejo, simplificando o registro de compras a prazo, aumentando a confiabilidade, tornando as operações mais eficientes e melhorando a satisfação do cliente. Além disso, o cliente busca uma solução que permita tomar decisões informadas com dados e seja acessível em termos tecnológicos e financeiros.
+ - A demanda do cliente para a empresa é melhorar o desempenho de pequenas e médias empresas no varejo, simplificando o registro de compras a prazo, aumentando a confiabilidade, tornando as operações mais eficientes e melhorando a satisfação do cliente. Além disso, o cliente busca uma solução que permita tomar decisões informadas com dados e seja acessível em termos tecnológicos e financeiros.
 
 # Usuario
   - Enventuais pessoas, fisicas ou juridicas, que desejam melhoras o desempenho de suas empresas no varejo.
