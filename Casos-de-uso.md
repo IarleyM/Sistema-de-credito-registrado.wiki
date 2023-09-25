@@ -99,7 +99,7 @@
    - Bloquear cliente.
    - Editar perfil.
  - A ação selecionada é realizada imediatamente.
-   -Existe a opção de desfazer.
+   - Existe a opção de desfazer.
 
 ### 3. Adicionar novo cliente.
  - Selecionar a opção "regitrar novo cliente"
