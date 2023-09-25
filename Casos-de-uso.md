@@ -14,10 +14,14 @@
 5. O ator recebe uma confirmação da compra registrada.
 
 **Fluxo Alternativo:**
-1. Usuário não possui credito disponível.
-  - compra não realizada.
-2. Produto indisponível.
-  - compra não completa.
+1. O ator não possui registro.
+   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
+2. Senha ou login informado incorreto.
+   - Destaque nos campus de senha e login e mensagem de erro.
+3. Usuário não possui credito disponível.
+   - compra não realizada, pop-up com mensagem de creditos insuficientes.
+4. Produto indisponível.
+   - compra não completa, pop-up com mensagem de falta de produto.
 
 **2. Caso de Uso: Consultar Histórico de Compras**
 
@@ -31,6 +35,14 @@
 3. Insere os filtros de pesquisa, como datas ou clientes específicos.
 4. A plataforma exibe o histórico de compras correspondente.
 5. O ator pode visualizar detalhes de cada compra.
+
+**Fluxo Alternativo:**
+1. O ator não possui registro.
+   - Pop-up informando, pergunta se o usuario desejar realizar o registro de uma nova conta.
+2. Senha ou login informado incorreto.
+   - Destaque nos campus de senha e login e mensagem de erro.
+3. O ator não possui autorização para visualizar os dados requeridos.
+   - mensagem exibindo o acesso indisponivel para aquele usuario.
 
 **3. Caso de Uso: Análise de Crédito do Cliente**
 
