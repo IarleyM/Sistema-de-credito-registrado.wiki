@@ -90,3 +90,23 @@
  - Seleciona o funcionario ou filial que desejar.
  - Seleciona o periodo que deseja verificar os registros.
  - O relatório é exibido na tela e tambem pode ser baixado. 
+
+### 2. Gerenciamento de Contas de Clientes existentes
+ - Seleciona o cliente que desejar.
+ - Seleciona a ação que desejar
+   - Ver registros.
+   - Excluir cliente.
+   - Bloquear cliente.
+   - Editar perfil.
+ - A ação selecionada é realizada imediatamente.
+   -Existe a opção de desfazer.
+
+### 3. Adicionar novo cliente.
+ - Selecionar a opção "regitrar novo cliente"
+ - Preencher os campos e clicar em salvar.
+ - O cliente é adcionado a base de dados.
+
+### 4. Adicionar novo produto
+ - Selecionar opção "adicionar novo produto"
+ - Informar as os dados do produto e salvar.
+ - O produto é adicinado a base de dados.
