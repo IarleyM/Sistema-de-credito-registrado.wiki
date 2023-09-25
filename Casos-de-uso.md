@@ -79,6 +79,12 @@
 **Fluxo Alternativo:**
 1. Senha ou login informado incorreto.
    - Destaque nos campus de senha e login e mensagem de erro.
+2. O ator não possui autorização para visualizar os resgistros e informações requeridas.
+   - mensagem exibindo o acesso indisponivel para aquele usuario.
+3. Opções de parametros para gerar relatório não selecionadas
+   - Destaque em todos os campos que devem ser selecionados e mensagem de que alguns parametros essenciais para o relatório não foram informados.
+
+# Casos de uso resumidos
 
 ### 5. Configuração de Notificações
 
