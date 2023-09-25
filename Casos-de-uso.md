@@ -118,9 +118,9 @@
 ### 2.Requisitar balanço patrimonial
  - Algumas vezes, o usuario que quer receber informações de saida de um produto especifico, mesmo não tendo sido ele (usuario) a cadastrar o produto, então ele vai na aba de pesquisa, busca o produto, seleciona-o e clica em visualizar produto, no canto superior esquerdo ele seleciona a caixa "acompanhar vendas", agora todos os registro de saida do produto serão notificados via relatorios periodicos.
 
-### 3.  
+### 3. Solicitar suporte técnico
+ - Um cliente que está tendo dificuldades técnicas ao usar a plataforma entra em contato com o suporte técnico por meio do chat da plataforma. Um representante de suporte técnico o atende e faz a triagem do tipo de problema que o cliente está tendo e busca junto ao cliente resolver o problema, fornecendo orientações passo a passo, caso ele não consiga orientar o cliente de modo que o problema seja resolvido, o atendente então passa o suporte para um funcionario especiaizado para esse então solucionar o problema. Tendo resovido o problema o atendimento é encerrado e um relatório do atendimento é gerado e é enviado para o cliente.
 
-
-
-
+### 4. Análise de Tendências de Compras
+ - O analista de negócios utiliza a plataforma para analisar o comportamento de compra dos clientes, selecionando parâmetros como período e critérios de seleção. A plataforma gera um relatório com informações sobre produtos mais vendidos, sazonalidade das compras, métodos de pagamento preferidos e horários de pico de compras. O analista usa essas informações para tomar decisões estratégicas, como aprimorar o estoque e planejar promoções. O relatório pode ser exportado para compartilhamento com a equipe de gestão.
 
