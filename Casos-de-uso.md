@@ -110,3 +110,7 @@
  - Selecionar opção "adicionar novo produto"
  - Informar as os dados do produto e salvar.
  - O produto é adicinado a base de dados.
+
+# Casos de uso informais
+
+### 1.
