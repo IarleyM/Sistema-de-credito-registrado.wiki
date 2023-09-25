@@ -1,6 +1,6 @@
 # Casos de uso completos
 
-## 1. Registrar Compras a Prazo
+### 1. Registrar Compras a Prazo
 
 **Pré-requisito:** Estar registrado no sistema
 
