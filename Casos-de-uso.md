@@ -31,10 +31,9 @@
 
 **Fluxo Principal:**
 1. O ator acessa a plataforma.
-2. Seleciona a opção para consultar o histórico de compras.
-3. Insere os filtros de pesquisa, como datas ou clientes específicos.
-4. A plataforma exibe o histórico de compras correspondente.
-5. O ator pode visualizar detalhes de cada compra.
+2. Insere os filtros de pesquisa, como datas ou clientes específicos.
+3. A plataforma exibe o histórico de compras correspondente.
+4. O ator pode visualizar detalhes de cada compra.
 
 **Fluxo Alternativo:**
 1. Senha ou login informado incorreto.
