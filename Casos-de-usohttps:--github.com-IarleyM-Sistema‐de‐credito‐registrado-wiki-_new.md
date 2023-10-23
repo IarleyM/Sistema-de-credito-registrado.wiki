@@ -2,18 +2,17 @@
 
 ### 1. Registrar Compras a Prazo
 
-**Pré-requisito:** Estar registrado no sistema
+**Pré-requisito:** Estar registrado no sistema e logado no sistema.
 
 **Ator Principal:** Vendedor ou Funcionário da Empresa Varejista
 
 **Descrição:** O ator principal registra uma compra a prazo feita por um cliente na plataforma "Crédito Varejo Fácil".
 
 **Fluxo Principal:**
-1. O ator acessa a plataforma.
-2. Seleciona a opção para registrar uma nova compra a prazo.
-3. Insere os detalhes da compra, incluindo nome do cliente, valor, prazo de pagamento, produtos adquiridos, etc.
-4. A plataforma valida as informações e registra a compra.
-5. O ator recebe uma confirmação da compra registrada.
+1. Seleciona a opção para registrar uma nova compra a prazo.
+2. Insere os detalhes da compra, incluindo nome do cliente, valor, prazo de pagamento, produtos adquiridos, etc.
+3. A plataforma valida as informações e registra a compra.
+4. O ator recebe uma confirmação da compra registrada.
 
 **Fluxo Alternativo:**
 1. Senha ou login informado incorreto.
